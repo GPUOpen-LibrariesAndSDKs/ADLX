@@ -146,7 +146,7 @@ uv run streamlit run app.py
 
 ## License
 
-ADLX SDK is distributed under the license included in [ADLX SDK License Agreement.pdf](ADLX%20SDK%20License%20Agreement.pdf) at the root of this repository.
+ADLX SDK is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
 ## Attribution
 
